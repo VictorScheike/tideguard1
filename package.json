@@ -73,7 +73,7 @@
   "dependencies": {
     "@mantine/core": "^9.5.0",
     "@mantine/form": "^9.5.0",
-    "@mantine/hooks": "^9.5.0",
+    "@mantine/hooks": "^9.5.1",
     "@mantine/notifications": "^9.5.0",
     "@tabler/icons-react": "^3.46.0",
     "chart.js": "^4.5.1",
